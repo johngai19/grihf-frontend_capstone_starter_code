@@ -44,7 +44,9 @@ npm run preview  # serve the production build (http://localhost:4173)
 
 ## Deployment
 
-Deployment URL: _(to be added after deployment)_
+The app is deployed on GitHub Pages:
+
+**https://johngai19.github.io/grihf-frontend_capstone_starter_code/**
 
 ## Screenshots
 
