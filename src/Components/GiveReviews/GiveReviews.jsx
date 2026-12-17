@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { doctors, getReviews } from '../../data';
 
-function ReviewForm() {
+function GiveReviews() {
   const [form, setForm] = useState({ doctor: '', rating: 0, comments: '' });
   const [reviews, setReviews] = useState(getReviews());
   const [submitted, setSubmitted] = useState(false);
@@ -64,4 +64,4 @@ function ReviewForm() {
   );
 }
 
-export default ReviewForm;
+export default GiveReviews;

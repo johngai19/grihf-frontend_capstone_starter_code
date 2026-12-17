@@ -55,6 +55,8 @@ a { color: #0b5cad; text-decoration: none; }
   background: #fff; border-radius: 14px; padding: 26px 22px;
   box-shadow: 0 4px 14px rgba(11, 92, 173, 0.10);
 }
+a.service-card { color: inherit; display: block; }
+a.service-card:hover { box-shadow: 0 6px 20px rgba(11, 92, 173, 0.20); }
 .service-icon { font-size: 36px; }
 .doctor-card { text-align: center; }
 .doctor-avatar, .profile-avatar {

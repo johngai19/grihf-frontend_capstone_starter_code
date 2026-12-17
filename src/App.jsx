@@ -6,8 +6,9 @@ import Login from './Components/Login/Login';
 import SignUp from './Components/Sign_Up/Sign_Up';
 import FindDoctorSearch from './Components/FindDoctorSearch/FindDoctorSearch';
 import AppointmentForm from './Components/AppointmentForm/AppointmentForm';
+import AppointmentFormIC from './Components/AppointmentFormIC/AppointmentFormIC';
 import Notification from './Components/Notification/Notification';
-import ReviewForm from './Components/ReviewForm/ReviewForm';
+import GiveReviews from './Components/GiveReviews/GiveReviews';
 import ProfileCard from './Components/ProfileCard/ProfileCard';
 
 function App() {
@@ -20,8 +21,9 @@ function App() {
         <Route path="/signup" element={<SignUp />} />
         <Route path="/find-doctor" element={<FindDoctorSearch />} />
         <Route path="/appointment" element={<AppointmentForm />} />
+        <Route path="/instant-consultation" element={<AppointmentFormIC />} />
         <Route path="/notifications" element={<Notification />} />
-        <Route path="/reviews" element={<ReviewForm />} />
+        <Route path="/reviews" element={<GiveReviews />} />
         <Route path="/profile" element={<ProfileCard />} />
       </Routes>
       <footer className="footer">

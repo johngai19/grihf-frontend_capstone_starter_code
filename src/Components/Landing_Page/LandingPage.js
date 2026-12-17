@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { doctors, specialities } from '../../data';
 import DoctorCard from '../DoctorCard/DoctorCard';
 
@@ -54,11 +55,11 @@ function LandingPage() {
       <section className="services">
         <h2>Our Services</h2>
         <div className="service-grid">
-          <div className="service-card">
+          <Link to="/instant-consultation" className="service-card">
             <div className="service-icon">🩺</div>
             <h3>Instant Consultation</h3>
             <p>Talk to a doctor right away for urgent, non-emergency concerns.</p>
-          </div>
+          </Link>
           <div className="service-card">
             <div className="service-icon">📅</div>
             <h3>Book Appointments</h3>
