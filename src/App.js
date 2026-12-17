@@ -1,0 +1,34 @@
+import React from 'react';
+import { HashRouter, Routes, Route } from 'react-router-dom';
+import Navbar from './Components/Navbar/Navbar';
+import LandingPage from './Components/Landing_Page/LandingPage';
+import Login from './Components/Login/Login';
+import SignUp from './Components/Sign_Up/Sign_Up';
+import FindDoctorSearch from './Components/FindDoctorSearch/FindDoctorSearch';
+import AppointmentForm from './Components/AppointmentForm/AppointmentForm';
+import Notification from './Components/Notification/Notification';
+import ReviewForm from './Components/ReviewForm/ReviewForm';
+import ProfileCard from './Components/ProfileCard/ProfileCard';
+
+function App() {
+  return (
+    <HashRouter>
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<LandingPage />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/signup" element={<SignUp />} />
+        <Route path="/find-doctor" element={<FindDoctorSearch />} />
+        <Route path="/appointment" element={<AppointmentForm />} />
+        <Route path="/notifications" element={<Notification />} />
+        <Route path="/reviews" element={<ReviewForm />} />
+        <Route path="/profile" element={<ProfileCard />} />
+      </Routes>
+      <footer className="footer">
+        <p>StayHealthy — Medical Appointment Booking. Your health, our responsibility.</p>
+      </footer>
+    </HashRouter>
+  );
+}
+
+export default App;
